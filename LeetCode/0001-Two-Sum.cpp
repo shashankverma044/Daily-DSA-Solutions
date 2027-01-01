@@ -2,7 +2,6 @@
 // Difficulty: Easy
 // Language: C++
 // Time Complexity: O(n) average
-// Space Complexity: O(n)
 
 #include <vector>
 #include <unordered_map>
